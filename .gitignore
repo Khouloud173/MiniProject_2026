@@ -1,0 +1,10 @@
+# Maven build output
+/target/
+
+# Local project archives (source/build bundles)
+*.zip
+
+# IDE-generated metadata
+.idea/
+*.iml
+.vscode/
